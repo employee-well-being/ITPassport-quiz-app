@@ -1,1 +1,0 @@
-# ITPassport-quiz-app
